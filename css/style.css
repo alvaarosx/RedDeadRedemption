@@ -58,11 +58,13 @@
     font-family: var(--texto);
     font-weight: bold;
     text-transform: uppercase;
-    transition: color 0.3s ease;
+    transition: color 0.3s;
 }
 
-.nav__link:hover,
+.nav__link:hover {
+    color: var(--primario-hover);
+}
+
 .nav__link--activo {
-    color: var(--primario);
+    border-bottom: 2px solid var(--primario);
 }
-

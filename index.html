@@ -7,6 +7,7 @@
     <title>Red Dead Redemption</title>
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/index.css">
+    <link rel="shortcut icon" href="./assets/images/favicon.svg" type="image/x-icon">
 </head>
 
 <body>
@@ -23,11 +24,11 @@
                     <li class="nav__item"><a href="index.html" class="nav__link nav__link--activo">Inicio</a></li>
                     <li class="nav__item"><a href="./pages/banda.html" class="nav__link">La Banda</a></li>
                     <li class="nav__item"><a href="./pages/arsenal.html" class="nav__link">Arsenal</a></li>
-                    <li class="nav__item"><a href="./pages/recompensa.html" class="nav__link">Recompensa</a></li>
+                    <li class="nav__item"><a href="./pages/caballos.html" class="nav__link">Caballos</a></li>
                 </ul>
             </nav>
         </header>
-        <main>
+        <main class="main">
             <section class="historia">
                 <div class="historia__contenido">
                     <img class="historia__titulo" src="./assets/images/logoRDR2.png" alt="">
@@ -42,7 +43,6 @@
                     <img src="./assets/images/arthurHistoria.png" alt="Red Dead Redemption 2" class="historia__imagen">
                 </div>
             </section>
-
             <section class="honor">
                 <h2 class="honor__titulo">Sistema de Honor</h2>
                 <div class="honor__barra">
@@ -50,8 +50,47 @@
                 </div>
                 <button class="honor__btn" id="btnHonor">Cambiar Moral</button>
             </section>
+            <section class="cards">
+                <article class="card">
+                    <a href="./pages/banda.html">
+                        <img src="./assets/images/la banda.webp" alt="La Banda" class="card__img">
+                    </a>
+                    <div class="card__contenido">
+                        <h3 class="card__titulo">LA BANDA</h3>
+                        <p class="card__texto">Conoce a los miembros de la banda de Van der Linde y sus historias.
+                        </p>
+                        <a href="./pages/banda.html" class="card__btn">Ver más</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <a href="./pages/arsenal.html">
+                        <img src="./assets/images/arma.webp" alt="Arsenal" class="card__img">
+                    </a>
+                    <div class="card__contenido">
+                        <h3 class="card__titulo">ARSENAL</h3>
+                        <p class="card__texto">Descubre las armas, revólveres y rifles más icónicos del oeste.</p>
+                        <a href="./pages/arsenal.html" class="card__btn">Ver más</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <a href="./pages/caballos.html">
+                        <img src="./assets/images/caballos.jpg" alt="Caballos" class="card__img">
+                    </a>
+                    <div class="card__contenido">
+                        <h3 class="card__titulo">CABALLOS</h3>
+                        <p class="card__texto">Explora las mejores razas de caballos, su velocidad y resistencia en la
+                            frontera.</p>
+                        <a href="./pages/caballos.html" class="card__btn">Ver más</a>
+                    </div>
+                </article>
+            </section>
         </main>
-        <footer></footer>
+        <footer class="footer">
+            <p class="footer__texto">Red Dead Redemption 2</p>
+            <p class="footer__nombre">Álvaro Sánchez Aranda</p>
+        </footer>
     </div>
     <script src="./js/script.js"></script>
 </body>
