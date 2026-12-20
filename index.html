@@ -1,13 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>cambiar</title>
+    <title>Red Dead Redemption</title>
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/index.css">
 </head>
-<body>
-   
 
-</body> 
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header__logo">
+                <a href="index.html">
+                    <img src="./assets/images/logoRDR2.png" alt="Red Dead Redemption 2" class="header__logo">
+                </a>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="index.html" class="nav__link nav__link--activo">Inicio</a></li>
+                    <li class="nav__item"><a href="./pages/banda.html" class="nav__link">La Banda</a></li>
+                    <li class="nav__item"><a href="./pages/arsenal.html" class="nav__link">Arsenal</a></li>
+                    <li class="nav__item"><a href="./pages/recompensa.html" class="nav__link">Recompensa</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="historia">
+                <div class="historia__contenido">
+                    <img class="historia__titulo" src="./assets/images/logoRDR2.png" alt="">
+                    <p class="historia__subtitulo">América, 1899. El fin de la era de los forajidos.</p>
+                    <p class="historia__texto">Tras un robo fallido en Blackwater, Arthur Morgan y la banda de Van der
+                        Linde huyen de agentes federales y cazarrecompensas por toda América. Mientras las divisiones
+                        internas amenazan al grupo, Arthur deberá elegir entre sus ideales y la lealtad a la banda.</p>
+                    <a href="#" class="historia__btn">Explorar
+                        Historia</a>
+                </div>
+                <div class="historia__imagen-contenedor">
+                    <img src="./assets/images/arthurHistoria.png" alt="Red Dead Redemption 2" class="historia__imagen">
+                </div>
+            </section>
+
+            <section class="honor">
+                <h2 class="honor__titulo">Sistema de Honor</h2>
+                <div class="honor__barra">
+                    <div class="honor__indicador" id="indicadorHonor"></div>
+                </div>
+                <button class="honor__btn" id="btnHonor">Cambiar Moral</button>
+            </section>
+        </main>
+        <footer></footer>
+    </div>
+    <script src="./js/script.js"></script>
+</body>
+
 </html>

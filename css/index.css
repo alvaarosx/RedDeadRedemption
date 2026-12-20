@@ -1,0 +1,128 @@
+/* Main */
+/* Sección historia */
+.historia {
+    display: flex;
+    gap: 3px;
+    padding: 30px;
+}
+
+.historia__contenido {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    font-family: var(--texto);
+}
+
+.historia__titulo {
+    width: 300px;
+}
+
+.historia__subtitulo {
+    font-family: var(--titulo);
+    color: var(--texto-oscuro);
+}
+
+.historia__btn {
+    font-family: var(--titulo);
+    text-decoration: none;
+    color: var(--texto-claro);
+    margin-top: 10px;
+    width: 180px;
+    text-align: center;
+    padding: 4px;
+    border-radius: 5px;
+    background-color: var(--primario);
+    transition: background-color 0.4s;
+}
+
+.historia__btn:hover{
+    background-color: var(--primario-hover);
+}
+
+.historia__imagen-contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.historia__imagen-contenedor {
+    width: 20%;
+    margin: 0 auto;
+}
+
+.historia__imagen {
+    width: 100%;
+    animation-name: gifHistoria;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes gifHistoria {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Sección Honor */
+.honor {
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.honor__titulo {
+    font-family: var(--titulo);
+}
+
+.honor__barra {
+    max-width: 600px;
+    height: 16px;
+    margin: 20px auto;
+    background: url(./../assets/images/FondobarraHonor.png);
+    border: 2px solid var(--color-borde);
+    border-radius: 10px;
+    position: relative;
+}
+
+.honor__indicador {
+    position: absolute;
+    width: 30px;
+    background-color: var(--primario);
+    height: 30px;
+    border-radius: 50%;
+    top: -9px;
+    left: 20px;
+    transition: transform 0.4s, background-color 0.4s;
+    border: 2px solid var(--color-borde);
+}
+
+.honor__indicador--bueno {
+    background-color: white;
+    transform: translateX(530px);
+}
+
+.honor__btn {
+    border: 1px solid var(--color-borde);
+    padding: 10px;
+    font-family: var(--texto);
+    font-weight: bold;
+    border-radius: 5px;
+    background-color: var(--primario);
+    color: var(--texto-claro);
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+
+.honor__btn:hover{
+    background-color: var(--primario-hover);
+}

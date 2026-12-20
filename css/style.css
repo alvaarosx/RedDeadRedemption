@@ -1,0 +1,68 @@
+@font-face {
+    font-family: "Rye";
+    src: url(./../assets/fonts/Rye/Rye-Regular.ttf);
+}
+
+:root {
+    --primario: #8b0000;
+    --primario-hover: #a81212;
+    --fondo-claro: #e6d5b8;
+    --fondo-oscuro: #121212;
+    --texto-claro: #f4f1ea;
+    --texto-oscuro: #1e1e1e;
+    --color-borde: #3a2e25;
+    --fondo-pagina: #a8a29e;
+
+    --titulo: "Rye", Georgia, serif;
+    --texto: "Segoe UI", Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: var(--fondo-pagina);
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--fondo-oscuro);
+    padding: 1rem 2rem;
+    border-bottom: 2px solid var(--primario);
+}
+
+.header__logo {
+    height: 45px;
+    display: block;
+}
+
+.nav__list {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav__link {
+    color: var(--texto-claro);
+    text-decoration: none;
+    font-family: var(--texto);
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.nav__link:hover,
+.nav__link--activo {
+    color: var(--primario);
+}
+
