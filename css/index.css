@@ -182,24 +182,6 @@
     opacity: 0.5;
 }
 
-/* Footer */
-.footer {
-    background-color: var(--fondo-oscuro);
-    color: var(--texto-claro);
-    border-top: 2px solid var(--primario);
-    text-align: center;
-    padding: 20px;
-    font-family: var(--titulo);
-    font-size: 14px;
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
-.footer__nombre {
-    font-family: var(--texto);
-}
-
 /* Media Queries */
 /* Lo he hecho con max-width porque hice la página primero desde la mayor resolucion */
 @media (max-width: 630px) {
