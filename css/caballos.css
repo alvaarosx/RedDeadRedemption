@@ -16,6 +16,8 @@
     margin-bottom: 20px;
 }
 
+/* Seccion de los caballos */
+
 .caballos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -73,4 +75,83 @@
 
 .card__btn:hover {
     background-color: var(--primario-hover);
+}
+
+/* Seccion del formulario */
+.compra {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 2px solid var(--primario);
+    border-radius: 10px;
+}
+
+.compra__titulo {
+    text-align: center;
+    font-family: var(--titulo);
+    margin-bottom: 20px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form__div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form__label {
+    font-size: 15px;
+}
+
+.form__input {
+    padding: 10px;
+    border: 1px solid var(--primario);
+    border-radius: 5px;
+    background-color: rgb(34, 34, 34);
+    color: var(--texto-claro);
+    font-family: var(--texto);
+}
+
+.form__btn {
+    padding: 10px;
+    background-color: var(--primario);
+    color: var(--texto-claro);
+    border: none;
+    border-radius: 5px;
+    font-family: var(--texto);
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.4s;
+}
+
+.form__btn:hover {
+    background-color: var(--primario-hover);
+}
+
+@media (max-width: 630px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav__list {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .caballos {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .compra {
+        margin: 20px;
+    }
 }
