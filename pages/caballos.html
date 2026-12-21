@@ -4,14 +4,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Red Dead Redemption - Caballos</title>
+    <title>Red Dead Redemption - Establo</title>
     <link rel="stylesheet" href="./../css/style.css">
     <link rel="stylesheet" href="./../css/caballos.css">
     <link rel="shortcut icon" href="./../assets/images/favicon.svg" type="image/x-icon">
 </head>
 
 <body>
+    <div class="container">
+        <header class="header">
+            <div class="header__logo">
+                <a href="./../index.html">
+                    <img src="./../assets/images/logoRDR2.png" alt="Red Dead Redemption 2" class="header__logo">
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="./../index.html" class="nav__link">Inicio</a></li>
+                    <li class="nav__item"><a href="./banda.html" class="nav__link">La Banda</a>
+                    </li>
+                    <li class="nav__item"><a href="./arsenal.html" class="nav__link">Arsenal</a>
+                    </li>
+                    <li class="nav__item"><a href="./caballos.html" class="nav__link nav__link--activo">Establo</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main class="main">
+            <h1 class="main__titulo">ESTABLO</h1>
+            <h2 class="main__subtitulo">Compra los mejores caballos de 1899.</h2>
+            <section class="caballos">
+                <article class="card">
+                    <img class="card__img" src="./../assets/images/caballos/arabeblanco.png" alt="">
+                    <div class="card__contenido">
+                        <h3>ÁRABE BLANCO</h3>
+                        <p class="card__precio">$850</p>
+                        <ul class="card__stats">
+                            <li>Velocidad: 9/10</li>
+                            <li>Aceleración: 9/10</li>
+                            <li>Salud: 8/10</li>
+                        </ul>
+                    </div>
+                    <a class="card__btn" target="_blank"
+                        href="https://reddead.fandom.com/es/wiki/%C3%81rabe">Reservar</a>
+                </article>
+                <article class="card">
+                    <img class="card__img" src="./../assets/images/caballos/missouri.png" alt="">
+                    <div class="card__contenido">
+                        <h3>MISSOURI FOX TROTTER</h3>
+                        <p class="card__precio">$950</p>
+                        <ul class="card__stats">
+                            <li>Velocidad: 7/10</li>
+                            <li>Aceleración: 5/10</li>
+                            <li>Salud: 5/10</li>
+                        </ul>
+                    </div>
+                    <a class="card__btn" target="_blank"
+                        href="https://reddead.fandom.com/wiki/Missouri_Fox_Trotter">Reservar</a>
+                </article>
+                <article class="card">
+                    <img class="card__img" src="./../assets/images/caballos/turcomano.jpg" alt="">
+                    <div class="card__contenido">
+                        <h3>TURCOMANO</h3>
+                        <p class="card__precio">$925</p>
+                        <ul class="card__stats">
+                            <li>Velocidad: 8/10</li>
+                            <li>Aceleración: 8/10</li>
+                            <li>Salud: 10/10</li>
+                        </ul>
+                    </div>
+                    <a class="card__btn" target="_blank"
+                        href="https://reddead.fandom.com/es/wiki/Turcomano_(RDR2)">Reservar</a>
+                </article>
+            </section>
+            <section class="compra">
+                <h2 class="compra__titulo">FORMULARIO DE COMPRA</h2>
 
+            </section>
+
+
+        </main>
+        <footer class="footer">
+            <p class="footer__texto">Red Dead Redemption 2</p>
+            <p class="footer__nombre">Álvaro Sánchez Aranda</p>
+        </footer>
+    </div>
+    <script src="./../js/script.js"></script>
 </body>
 
 </html>

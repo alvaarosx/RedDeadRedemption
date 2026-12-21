@@ -64,7 +64,7 @@
 }
 
 @media (max-width: 630px) {
-    .tabla-contenedor {
+    .container-tabla {
         padding: 10px;
     }
 
