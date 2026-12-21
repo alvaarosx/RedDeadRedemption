@@ -79,7 +79,40 @@
             </section>
             <section class="compra">
                 <h2 class="compra__titulo">FORMULARIO DE COMPRA</h2>
+                <form class="form" action="#">
+                    <div class="form__div">
+                        <label class="form__label" for="nombre">Nombre completo</label>
+                        <input class="form__input" type="text" name="nombre" placeholder="Arthur Morgan"
+                            minlength="3" required>
+                    </div>
 
+                    <div class="form__div">
+                        <label class="form__label" for="email">Correo electrónico</label>
+                        <input class="form__input" type="email" name="email"
+                            placeholder="arthur@morgan.com" required>
+                    </div>
+
+                    <div class="form__div">
+                        <label class="form__label" for="caballo">Caballo</label>
+                        <select class="form__input" name="caballo" required>
+                            <option value="arabe">Árabe Blanco - $850</option>
+                            <option value="missouri">Missouri Fox Trotter - $950</option>
+                            <option value="turcomano">Turcomano - $925</option>
+                        </select>
+                    </div>
+
+                    <div class="form__div">
+                        <label class="form__label" for="fecha">Fecha de recogida</label>
+                        <input class="form__input" type="date" name="fecha" required>
+                    </div>
+
+                    <div class="form__div">
+                        <label class="form__label" for="telefono">Teléfono de contacto</label>
+                        <input class="form__input" type="tel" name="telefono" placeholder="Ejemplo: 612345678" required>
+                    </div>
+
+                    <button class="form__btn" type="submit">Confirmar reserva</button>
+                </form>
             </section>
 
 
