@@ -9,8 +9,88 @@
     <link rel="stylesheet" href="./../css/arsenal.css">
     <link rel="shortcut icon" href="./../assets/images/favicon.svg" type="image/x-icon">
 </head>
-<body>
 
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header__logo">
+                <a href="./../index.html">
+                    <img src="./../assets/images/logoRDR2.png" alt="Red Dead Redemption 2" class="header__logo">
+                </a>
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="./../index.html" class="nav__link">Inicio</a></li>
+                    <li class="nav__item"><a href="./banda.html" class="nav__link">La Banda</a>
+                    </li>
+                    <li class="nav__item"><a href="./arsenal.html" class="nav__link   nav__link--activo">Arsenal</a>
+                    </li>
+                    <li class="nav__item"><a href="./caballos.html" class="nav__link">Caballos</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main class="main">
+            <section class="arsenal">
+                <h1 class="main__titulo">ARSENAL</h1>
+                <h2 class="main__subtitulo">Armas disponibles en RDR2.</h2>
+                <section class="galeria-armas">
+                    <img src="./../assets/images/arsenal/cattleman.webp" alt="Cattleman" class="galeria-armas__img">
+                    <img src="./../assets/images/arsenal/schofield.jpg" alt="Schofield" class="galeria-armas__img">
+                    <img src="./../assets/images/arsenal/carabina.webp" alt="Carabina" class="galeria-armas__img">
+                    <img src="./../assets/images/arsenal/corredera.png" alt="Corredera" class="galeria-armas__img">
+                </section>
+                <div class="container-tabla">
+                    <table class="tabla">
+                        <thead>
+                            <tr>
+                                <th>Arma</th>
+                                <th>Tipo</th>
+                                <th>Daño</th>
+                                <th>Alcance</th>
+                                <th>Precio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Revólver Cattleman</td>
+                                <td>Revólver</td>
+                                <td>Medio</td>
+                                <td>Corto</td>
+                                <td>$50</td>
+                            </tr>
+                            <tr>
+                                <td>Revólver Schofield</td>
+                                <td>Revólver</td>
+                                <td>Alto</td>
+                                <td>Medio</td>
+                                <td>$84</td>
+                            </tr>
+                            <tr>
+                                <td>Carabina de repetición</td>
+                                <td>Repetidor</td>
+                                <td>Medio</td>
+                                <td>Medio</td>
+                                <td>$90</td>
+                            </tr>
+                            <tr>
+                                <td>Escopeta de corredera</td>
+                                <td>Escopeta</td>
+                                <td>Muy Alto</td>
+                                <td>Corto</td>
+                                <td>$148</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+        <footer class="footer">
+            <p class="footer__texto">Red Dead Redemption 2</p>
+            <p class="footer__nombre">Álvaro Sánchez Aranda</p>
+        </footer>
+    </div>
+    <script src="./../js/script.js"></script>
 </body>
 
 </html>
