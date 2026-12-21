@@ -1,0 +1,76 @@
+.main {
+    background-color: var(--fondo-oscuro);
+    font-family: var(--texto);
+    color: var(--texto-claro);
+}
+
+.main__titulo {
+    text-align: center;
+    font-family: var(--titulo);
+    padding-top: 10px;
+}
+
+.main__subtitulo {
+    text-align: center;
+}
+
+.container-tabla {
+    padding: 30px;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--texto);
+    color: var(--texto-claro);
+    border: 2px solid var(--primario);
+}
+
+.tabla thead {
+    background-color: var(--primario);
+}
+
+.tabla th,
+.tabla td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--primario);
+}
+
+.tabla tbody tr:hover {
+    background-color: var(--primario-hover);
+}
+
+.galeria-armas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 30px 0;
+    flex-wrap: wrap;
+}
+
+.galeria-armas__img {
+    width: 280px;
+    height: 160px;
+    object-fit: cover;
+    border: 2px solid var(--primario);
+    border-radius: 8px;
+    background-color: var(--fondo-oscuro);
+    transition: transform 0.3s;
+}
+
+.galeria-armas__img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 630px) {
+    .container-tabla {
+        padding: 10px;
+    }
+
+    .tabla th,
+    .tabla td {
+        padding: 6px;
+        font-size: 12px;
+    }
+}

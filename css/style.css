@@ -34,7 +34,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: var(--fondo-oscuro);
+    background: url(./../assets/images/fondoRoto.avif);
     padding: 1rem 2rem;
     border-bottom: 2px solid var(--primario);
 }
@@ -67,4 +67,29 @@
 
 .nav__link--activo {
     border-bottom: 2px solid var(--primario);
+}
+
+
+/* Footer */
+.footer {
+    background: url(./../assets/images/fondoRoto.avif);
+    color: var(--texto-claro);
+    border-top: 2px solid var(--primario);
+    text-align: center;
+    padding: 20px;
+    font-family: var(--titulo);
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.footer__texto,
+.footer__nombre {
+    background:transparent;
+
+}
+
+.footer__nombre {
+    font-family: var(--texto);
 }
