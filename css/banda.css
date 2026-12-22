@@ -73,6 +73,50 @@
 }
 
 /* Media Queries */
+/* Para cuando la resolucion supera los 1200px, hacemos que se cambie el header de lado y se ajusten las cards para que no quede ningun hueco vacío */
+@media (min-width: 1200px) {
+    .main__titulo {
+        margin-top: 30px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        grid-template-areas:
+            "header main"
+            "footer footer";
+    }
+
+    .header {
+        grid-area: header;
+        display: flex;
+        align-items: start;
+        justify-content: start;
+        padding-top: 50px;
+        flex-direction: column;
+        gap: 60px;
+        border-right: 2px solid var(--primario);
+    }
+
+    .nav__list {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main {
+        grid-area: main;
+    }
+
+    .footer {
+        grid-area: footer;
+    }
+}
+
+/* Esta es para que  cuando la resolucion es menor a 630px no se colapsen las cards ni el header*/
 @media (max-width: 630px) {
     .header {
         flex-direction: column;
@@ -87,6 +131,7 @@
 
     .main__titulo {
         font-size: 24px;
+        padding: 10px;
     }
 
     .main__subtitulo {
