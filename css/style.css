@@ -35,7 +35,7 @@
     justify-content: space-between;
     align-items: center;
     background: url(./../assets/images/fondoRoto.avif);
-    padding: 1rem 2rem;
+    padding: 15px 30px;
     border-bottom: 2px solid var(--primario);
 }
 
