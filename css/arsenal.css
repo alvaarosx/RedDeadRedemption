@@ -1,3 +1,4 @@
+/* Main */
 .main {
     background-color: var(--fondo-oscuro);
     font-family: var(--texto);
@@ -18,6 +19,7 @@
     padding: 30px;
 }
 
+/* Tabla */
 .tabla {
     width: 100%;
     border-collapse: collapse;
@@ -41,6 +43,7 @@
     background-color: var(--primario-hover);
 }
 
+/* Para la galería de las armas */
 .galeria-armas {
     display: flex;
     justify-content: center;
@@ -65,7 +68,7 @@
 
 
 /* Media queries */
-/* Cambia el header al lado, y agranda las fotos de la galería-*/
+/* Cambia el header al lado, y agranda las fotos de la galería */
 @media (min-width: 1200px) {
     .main__titulo {
         margin-top: 30px;
@@ -73,7 +76,7 @@
 
     .container {
         display: grid;
-        grid-template-columns: 1fr 7fr;
+        grid-template-columns: 200px 1fr;
         grid-template-areas:
             "header main"
             "footer footer";

@@ -1,3 +1,4 @@
+/* Main */
 .main {
     background-color: var(--fondo-oscuro);
     font-family: var(--texto);
@@ -14,6 +15,7 @@
     text-align: center;
 }
 
+/* Seccion de cards */
 .cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));

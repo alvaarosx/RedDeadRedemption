@@ -1,3 +1,4 @@
+/* Main */
 .main {
     background-color: var(--fondo-oscuro);
     font-family: var(--texto);
@@ -17,7 +18,6 @@
 }
 
 /* Seccion de los caballos */
-
 .caballos {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -144,7 +144,7 @@
 
     .container {
         display: grid;
-        grid-template-columns: 1fr 7fr;
+        grid-template-columns: 200px 1fr;
         grid-template-areas:
             "header main"
             "footer footer";
